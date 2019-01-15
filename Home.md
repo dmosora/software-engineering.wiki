@@ -10,6 +10,8 @@ This location will be the source of truth for documents, examples, and helpful i
 
 [Slides Bucket](https://drive.google.com/drive/folders/168299R9sIJi7LHAaBW5AXlSyfC_vUitS)
 
+### Tools
+
 [Python Anywhere](https://www.pythonanywhere.com)
 
 [Coder.com](https://coder.com)
