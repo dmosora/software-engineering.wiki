@@ -4,7 +4,15 @@
 
 This location will be the source of truth for documents, examples, and helpful information. As software evolves, so will these documents and the content herein. If I need to correct or clarify some portion of what we've covered, or add to it, using this will make sure you have the most up to date version.
 
+***Office Hours***
+
+4:30-5:30 and 6:45 to ~7:45 TR
+
+Main Hall 310G, Desk 17 (Back right corner)
+
 ### Important Locations
+
+Viewable to kent.edu google accounts.
 
 [Course Syllabus](https://docs.google.com/document/d/1LYGY4no4vrjq1QhFpJh9_Dhfbfn0pQH8mZExudDKazc/)
 
