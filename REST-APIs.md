@@ -7,3 +7,5 @@ REST is the most common and straightforward type of Web API. Web APIs allow a br
 ## Resources
 
 [List of Public APIs](https://github.com/toddmotto/public-apis)
+
+[Web API WIkipedia](https://en.wikipedia.org/wiki/Web_API)
