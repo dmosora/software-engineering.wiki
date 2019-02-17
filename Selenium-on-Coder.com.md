@@ -53,7 +53,9 @@ Out[5]:
 
 ## Debugging
 
-[Reset Coder.com container](https://coder.com/docs/containers) - This is a good step to start from a blank slate in case something went awry. **This will not affect your project code**, only installations (pip, apt-get, etc.) and configuration (Linux users, linux file permissions, etc.)!
+[Reset Coder.com container](https://coder.com/docs/containers) - This is a good step to start from a blank slate in case something went awry. This will not affect your project code, only installations (pip, apt-get, etc.) and configuration (Linux users, linux file permissions, etc.)!
+
+***WARNING -- This WILL remove your ssh keypair. Back it up first so you can recreate it in ~/.ssh/id_rsa later without having to set up a new value in Github.***
 
 [Setup Instructions Source](https://christopher.su/2015/selenium-chromedriver-ubuntu/) - I based most of what to do off of this blog, but the instructions above have been pared down to only the things needed to work on Coder.com
 
