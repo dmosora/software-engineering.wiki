@@ -1,6 +1,6 @@
 ## Introduction
 
-Coder.com has a unique environment, since it's running on docker, uses a root user by default, and has a bit of a minimal Ubuntu installation. Selenium and the Chrome WebDriver need a bit of coaxing to run behavioral tests. At the end of this article, there are some debugging steps and information to help use other browsers.
+Coder.com has a unique environment, since it's running in a container, uses a root user by default, and has a bit of a minimal Ubuntu installation. Selenium and the Chrome WebDriver need a bit of coaxing to run behavioral tests. At the end of this article, there are some debugging steps and information to help use other browsers.
 
 ## Running Selenium
 
