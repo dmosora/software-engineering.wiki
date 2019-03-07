@@ -43,3 +43,8 @@ Free developer cloud IDE. Consistent development environment, regardless of phys
 
 [Codecademy](https://www.codecademy.com/)
 - Free courses in Git, Javascript, SQL, etc.
+
+### Good Reads
+
+[ChaosMonkey](https://github.com/Netflix/chaosmonkey)
+[Principles of Chaos Engineering](http://principlesofchaos.org/)
