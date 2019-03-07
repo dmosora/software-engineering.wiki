@@ -24,9 +24,17 @@ Hosted publicly:
 
 ### Tools
 
-[Python Anywhere](https://www.pythonanywhere.com)
+#### [Python Anywhere](https://www.pythonanywhere.com)
 
-[Coder.com](https://coder.com)
+Infrastructure as a Service for hosting Python-based web applications. Free tier good for testing deployments. Paid plan gives more control over deployment options, custom domain, Jupyter notebook support, etc.
+
+#### [Coder.com](https://coder.com)
+
+Free developer cloud IDE. Consistent development environment, regardless of physical computer. This is currently an Alpha service, but improving rapidly. ***It's also newly open sourced***
+
+- [codercom on Github](https://github.com/codercom)
+- [code-server Github repository](https://github.com/codercom/code-server) - This is Coder.com's backend, e.g., hosted VSCode implementation.
+- [codercom/bugs](https://github.com/codercom/bugs) - This is a bug tracker for Coder.com itself as a whole.
 
 ### Resources
 
