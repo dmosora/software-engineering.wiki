@@ -43,6 +43,7 @@ Free developer cloud IDE. Consistent development environment, regardless of phys
 
 [Codecademy](https://www.codecademy.com/)
 - Free courses in Git, Javascript, SQL, etc.
+- [Starting a group project](https://www.youtube.com/watch?v=Lnm3CVeLo7g) by Codecademy (Youtube)
 
 ### Good Reads
 
